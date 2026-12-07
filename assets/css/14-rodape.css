@@ -1,0 +1,10 @@
+/* Kmoon climb · rodape */
+footer{padding:2rem 5vw;border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.footer-logo{font-family:var(--fh);font-weight:900;font-size:1.2rem;text-transform:uppercase;letter-spacing:.05em}
+.footer-logo span{color:var(--orange)}
+.footer-links{display:flex;gap:2rem}
+.footer-links a{font-family:var(--fh);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);transition:color var(--transition)}
+.footer-links a:hover{color:var(--orange)}
+.footer-note{font-size:.75rem;color:var(--muted)}
+footer{background:#0A0A0A !important}
+footer{border-top:none !important;border-bottom:none !important}

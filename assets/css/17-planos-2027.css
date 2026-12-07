@@ -1,0 +1,18 @@
+/* 2027: cards iguais e simétricos */
+#plans .ec{height:100%}
+#plans .ec-top{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-height:52px}
+#plans .ec-bs{margin-left:0;justify-content:flex-start;min-height:20px}
+#plans .ec-nm{min-height:1.2em}
+#plans .ec-pr{min-height:96px;align-content:flex-end}
+#plans .ec-pa{min-height:1.3em}
+#plans .ec-q{min-height:3em}
+#plans .ec-cta{margin-top:auto}
+#plans .ec-in{margin-bottom:12px}
+#plans .ec-sob{font-family:var(--fh);font-weight:900;font-size:2.2rem;line-height:1;color:var(--text)}
+#plans .cat-grid{display:grid;gap:16px;grid-template-columns:1fr;max-width:900px;margin:0 auto}
+@media(min-width:760px){#plans .cat-grid{grid-template-columns:1fr 1fr}}
+#plans #p-kids .cat-grid{grid-template-columns:1fr;max-width:440px}
+.av-top{max-width:900px;margin:8px auto 28px;display:block!important;opacity:1!important;transform:none!important}
+.av-top .av-h{text-align:center;color:#ddd;font-size:1rem;margin:0 0 12px}
+.av-top .ec{max-width:440px;margin:0 auto}
+#p-amigos .ec-pr{min-height:0}

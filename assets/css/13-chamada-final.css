@@ -1,0 +1,17 @@
+/* Kmoon climb · chamada-final */
+#cta-final{text-align:center;position:relative;overflow:hidden;padding:10rem 5vw 14rem}
+#cta-final::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 50%,rgba(255,85,0,.07) 0%,transparent 70%);pointer-events:none}
+#cta-final::after{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,85,0,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,85,0,.025) 1px,transparent 1px);background-size:64px 64px;pointer-events:none}
+.cta-f-eyebrow{font-family:var(--fh);font-weight:600;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--orange);margin-bottom:1.5rem;display:flex;align-items:center;justify-content:center;gap:12px;position:relative;z-index:1}
+.cta-f-eyebrow::before,.cta-f-eyebrow::after{content:'';display:block;width:40px;height:2px;background:var(--orange)}
+h2.cta-big{font-family:var(--fh);font-weight:900;font-size:clamp(4rem,12vw,10rem);line-height:.88;text-transform:uppercase;letter-spacing:-.02em;color:var(--text);margin-bottom:1.5rem;position:relative;z-index:1}
+h2.cta-big em{color:var(--orange)}
+.cta-sub{font-family:var(--fh);font-style:italic;font-size:1.1rem;color:var(--muted);margin-bottom:3rem;position:relative;z-index:1}
+.cta-actions{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;position:relative;z-index:1;margin-bottom:1.5rem}
+@media(max-width:480px){
+  .cta-big{font-size:clamp(3rem,14vw,6rem)}
+}
+#cta-final{background:#0A0A0A !important}
+#cta-final::before,#cta-final::after{display:none !important;content:none !important}
+.cta-big,.cta-sub,.cta-f-eyebrow{text-align:center}
+#cta-final .cta-actions{display:flex;justify-content:center}

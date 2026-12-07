@@ -1,0 +1,53 @@
+/* Kmoon climb · modais */
+.modal-overlay{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;padding:1rem;backdrop-filter:blur(4px)}
+.modal-overlay.open{display:flex}
+.modal-box{background:var(--dark);border:1px solid var(--border2);width:100%;max-width:520px;max-height:90vh;overflow-y:auto;position:relative}
+.modal-header{display:flex;align-items:center;justify-content:space-between;padding:1.5rem 2rem;border-bottom:1px solid var(--border)}
+.modal-title{font-family:var(--fh);font-weight:900;font-size:1.4rem;text-transform:uppercase;letter-spacing:.04em;color:var(--text)}
+.modal-close{background:none;border:none;color:var(--muted);font-size:1.5rem;line-height:1;transition:color var(--transition);padding:4px}
+.modal-close:hover{color:var(--text)}
+.modal-body{padding:2rem}
+.modal-discount{text-align:center;background:var(--orange-glow);border:1px solid var(--border-orange);padding:1.2rem;margin-bottom:2rem}
+.modal-discount p{font-family:var(--fh);font-weight:900;font-size:1.1rem;text-transform:uppercase;letter-spacing:.08em;color:var(--orange)}
+.modal-discount span{font-size:.82rem;color:var(--muted);display:block;margin-top:4px}
+.modal-group{margin-bottom:1.2rem}
+.modal-group label{font-family:var(--fh);font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:6px}
+.modal-group input,.modal-group select{width:100%;background:var(--card);border:1px solid var(--border2);color:var(--text);font-family:var(--fb);font-size:.95rem;padding:12px 14px;outline:none;transition:border-color var(--transition);-webkit-appearance:none;appearance:none;border-radius:0}
+.modal-group input:focus,.modal-group select:focus{border-color:var(--orange)}
+.modal-group select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23888880' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-color:var(--card)}
+.modal-group select option{background:var(--dark)}
+.modal-submit{width:100%;background:var(--orange);color:#0A0A0A;border:none;font-family:var(--fh);font-weight:700;font-size:1rem;letter-spacing:.08em;text-transform:uppercase;padding:16px;margin-top:.5rem;transition:background var(--transition);clip-path:polygon(10px 0%,100% 0%,calc(100% - 10px) 100%,0% 100%)}
+.modal-submit:hover{background:#FF7A33}
+.modal-terms{font-size:.75rem;color:var(--muted);text-align:center;margin-top:1rem;line-height:1.5}
+.kq-ov{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.78);display:flex;align-items:flex-end;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s ease}
+.kq-ov.open{opacity:1;pointer-events:auto}
+.kq-box{width:100%;max-width:560px;max-height:92vh;overflow:auto;background:#121212;border:1.5px solid rgba(255,85,0,.45);border-radius:22px 22px 0 0;padding:22px 18px 26px;transform:translateY(30px);transition:transform .3s ease}
+.kq-ov.open .kq-box{transform:none}
+@media(min-width:700px){
+  .kq-ov{align-items:center}
+  .kq-box{border-radius:22px}
+}
+.kq-box h3{font-family:var(--fh);font-size:1.6rem;margin:0 0 4px;color:#fff}
+.kq-box .kq-sub{color:#bbb;margin:0 0 16px;font-size:.95rem}
+.kq-x{float:right;background:none;border:0;color:#fff;font-size:1.6rem;cursor:pointer;line-height:1}
+.kq-f label{display:block;font-size:.85rem;color:#ddd;margin:12px 0 5px;font-weight:600}
+.kq-f label i{font-style:normal;color:#999;font-weight:400}
+.kq-f input,.kq-f select,.kq-f textarea{width:100%;box-sizing:border-box;background:#1c1c1c;border:1px solid #333;border-radius:12px;color:#fff;padding:12px;font-size:1rem}
+.kq-f input:focus,.kq-f select:focus,.kq-f textarea:focus{outline:none;border-color:#FF5500}
+.kq-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kq-ck{display:flex!important;gap:10px;align-items:flex-start;font-weight:400!important;line-height:1.45}
+.kq-ck input{width:20px;height:20px;flex:0 0 auto;margin-top:2px;accent-color:#FF5500}
+.kq-ck a{color:#FF5500}
+.kq-go{display:block;width:100%;margin-top:18px;padding:15px;border:0;border-radius:14px;background:#FF5500;color:#0A0A0A;font-weight:800;font-size:1rem;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.kq-err{color:#ff8a80;font-size:.85rem;margin-top:10px;min-height:1em}
+.kh-ov{position:fixed;inset:0;z-index:9998;background:rgba(0,0,0,.78);display:flex;align-items:flex-end;justify-content:center;opacity:0;pointer-events:none;transition:opacity .25s}
+.kh-ov.open{opacity:1;pointer-events:auto}
+.kh-box{width:100%;max-width:520px;background:#121212;border:1.5px solid rgba(255,85,0,.45);border-radius:22px 22px 0 0;padding:22px 18px 28px}
+@media(min-width:700px){
+  .kh-ov{align-items:center}
+  .kh-box{border-radius:22px}
+}
+.kh-box h3{font-family:var(--fh);font-size:1.5rem;color:#fff;margin:0 0 14px}
+.kh-op{display:block;width:100%;text-align:left;margin:0 0 10px;padding:15px 14px;border-radius:14px;border:1px solid #333;background:#1c1c1c;color:#fff;font-size:1rem;cursor:pointer}
+.kh-op:active,.kh-op:hover{border-color:#FF5500}
+.kh-x{float:right;background:none;border:0;color:#fff;font-size:1.5rem;cursor:pointer}

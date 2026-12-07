@@ -1,0 +1,17 @@
+/* Kmoon climb · whatsapp */
+.wa-float{position:fixed;bottom:1.5rem;right:1.5rem;z-index:300;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.4);transition:transform .2s,box-shadow .2s,bottom .3s ease}
+.wa-float:hover{transform:scale(1.1);box-shadow:0 6px 28px rgba(37,211,102,.5)}
+.wa-float svg{width:28px;height:28px;fill:#fff}
+.sticky-cta-bar{position:fixed;bottom:0;left:0;right:0;z-index:200;background:rgba(10,10,10,.97);border-top:2px solid var(--border-orange);padding:10px 16px;display:none;align-items:center}
+.sticky-cta-bar .btn-primary{flex:1;text-align:center;justify-content:center;font-size:.88rem;padding:14px;display:flex}
+@media(max-width:900px){
+  .sticky-cta-bar{display:flex}
+  .wa-float{display:none !important}
+}
+@media(min-width:901px){
+  .sticky-wa-btn{display:none !important}
+  .sticky-cta-bar .btn-primary{flex:1}
+}
+@media(max-width:700px){
+  .wa-float{display:flex!important;width:56px;height:56px;right:16px;bottom:16px!important}
+}

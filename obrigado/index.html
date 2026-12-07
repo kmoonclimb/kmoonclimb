@@ -85,7 +85,7 @@
     var K = window.KMOON || {};
     if (K.listaAtiva && K.listaAtiva()) document.getElementById('aviso-email').hidden = false;
     var aula = document.getElementById('cta-aula');
-    if (K.whatsapp) aula.href = K.whatsapp('Olá Rodrigo! Baixei o e-book 5 Movimentos e quero agendar uma Aula Avulsa com 40% OFF na 1ª compra.');
+    if (K.whatsapp) aula.href = K.whatsapp('Olá! Vim pelo site. Baixei o e-book 5 Movimentos e quero agendar uma Aula Avulsa com 40% OFF na 1ª compra.');
     aula.addEventListener('click', function () { if (K.conversao) K.conversao('2hrdCM3Gj74cEO7pgr8-'); try { gtag('event', 'whatsapp_click', { event_category: 'conversion', event_label: 'obrigado_aula' }); } catch (e) {} });
     document.getElementById('cta-ebook').addEventListener('click', function () { try { gtag('event', 'ebook_checkout_click', { event_category: 'ecommerce', event_label: 'obrigado_5_erros' }); } catch (e) {} });
     document.getElementById('baixar').addEventListener('click', function () { try { gtag('event', 'ebook_download', { event_category: 'lead', event_label: '5_movimentos' }); } catch (e) {} });
@@ -98,7 +98,7 @@
     <nav>
       <a href="/">Aulas e planos</a>
       <a href="/ebook-gratis/">E-book grátis</a>
-      <a href="/empresas/">Empresas</a>
+      <a href="/#p-amigos">Empresas</a>
       <a href="https://instagram.com/kmoonclimb" target="_blank" rel="noopener">Instagram</a>
       <a href="/privacidade/">Privacidade</a>
     </nav>

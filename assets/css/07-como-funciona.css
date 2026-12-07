@@ -1,0 +1,13 @@
+/* Kmoon climb · como-funciona */
+#como-funciona{padding:3.5rem 1.5rem;max-width:1200px;margin:0 auto}
+.cf-steps{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:900px){
+  .cf-steps{grid-template-columns:repeat(3,1fr)}
+}
+.cf-steps li{display:flex;flex-direction:column;gap:.4rem;padding:1.2rem;background:var(--card);border:1px solid var(--border);border-top:3px solid var(--orange);border-radius:4px}
+.cf-steps b{color:var(--text);font-size:1.1rem}
+.cf-steps span{color:var(--muted);line-height:1.5}
+#como-funciona{background:#0A0A0A !important}
+.cf-steps>*{border-radius:18px}
+.cf-steps li{text-align:center}
+#como-funciona .sec-tag,#como-funciona .sec-title{text-align:center}
