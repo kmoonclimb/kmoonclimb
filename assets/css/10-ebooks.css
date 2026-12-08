@@ -19,6 +19,21 @@
   .ebooks-intro-block{grid-template-columns:1fr;gap:2rem}
   .ebooks-grid{grid-template-columns:repeat(2,1fr)}
 }
+@media(min-width:1200px){
+  .ebooks-intro-block{
+    grid-template-columns:1fr;
+    gap: 2rem;}
+  .sec-lead.rv.d2 {
+    text-align: center;
+    margin: auto;
+  }
+  #ebooks {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+}
 .ebook-carousel-outer{
   position:relative;
   max-width:840px;

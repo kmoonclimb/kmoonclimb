@@ -16,3 +16,7 @@
 .av-top .av-h{text-align:center;color:#ddd;font-size:1rem;margin:0 0 12px}
 .av-top .ec{max-width:440px;margin:0 auto}
 #p-amigos .ec-pr{min-height:0}
+
+@media(min-width:1200px) {
+    .av-top .ec{max-width:600px;}
+}

@@ -12,3 +12,20 @@
 .pj-fim .pj-big b{color:#cfcfcf}
 .pj-alert{background:rgba(255,85,0,.12);border:1px solid rgba(255,85,0,.5);border-radius:10px;padding:10px 12px;color:#fff;font-size:.9rem}
 .pj-warn{font-size:.82rem;line-height:1.4;color:#ffb38a;margin:6px 0 4px}
+.strong{font-weight: 900;}
+.pj-txt b {
+    margin-left: 0.25rem;
+}
+.pj-warn span {
+    margin-right: 0.25rem;
+}
+
+@media(min-width:1200px) {
+    .pj-cd {
+        font-size: 1.25rem;
+    }
+
+    .pj-big {
+        font-size:clamp(1.35rem,5vw,2.5rem);
+    }
+}
