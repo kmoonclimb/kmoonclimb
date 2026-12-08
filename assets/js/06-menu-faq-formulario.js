@@ -25,11 +25,29 @@ function _navOutside(e){
 }
 
 // ── FAQ ──
-function toggleFaq(btn){
-  const item = btn.parentElement;
-  const isOpen = item.classList.contains('open');
-  document.querySelectorAll('.faq-item.open').forEach(i=>i.classList.remove('open'));
-  if(!isOpen) item.classList.add('open');
+function toggleFaq(button) {
+    const item = button.closest(".faq-item");
+    const answer = item.querySelector(".faq-a");
+
+    if (item.classList.contains("open")) {
+        // Close
+        answer.style.height = answer.scrollHeight + "px";
+
+        requestAnimationFrame(() => {
+            item.classList.remove("open");
+            answer.style.height = "0px";
+        });
+
+    } else {
+        // Open
+        item.classList.add("open");
+
+        answer.style.height = "0px";
+
+        requestAnimationFrame(() => {
+            answer.style.height = answer.scrollHeight + "px";
+        });
+    }
 }
 
 // ── MODAL ──
@@ -115,3 +133,23 @@ const stickyObserver = new IntersectionObserver(entries=>{
   }
 },{threshold:0.1});
 stickyObserver.observe(heroSection);
+
+
+const faqGrid = document.querySelector(".faq-grid");
+const faqItems = [...faqGrid.querySelectorAll(".faq-item")];
+
+const leftColumn = document.createElement("div");
+const rightColumn = document.createElement("div");
+
+leftColumn.classList.add("faq-column");
+rightColumn.classList.add("faq-column");
+
+faqItems.forEach((item, index) => {
+    if (index % 2 === 0) {
+        leftColumn.appendChild(item);
+    } else {
+        rightColumn.appendChild(item);
+    }
+});
+
+faqGrid.append(leftColumn, rightColumn);
